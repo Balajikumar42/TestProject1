@@ -10,7 +10,7 @@ public class Class12 {
 		
 		ChromeDriver driver=new ChromeDriver();
 
-		driver.get("https://www.google.co.in/");
+		driver.get("https://www.gmail.com/");
 		
 		Thread.sleep(3000);
 		
